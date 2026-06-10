@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Shaden Alsaif 👋
 
-<!--
-**shadenalsaif-creator/shadenalsaif-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science (AI) student at Princess Nourah bint Abdulrahman University — Riyadh, Saudi Arabia
 
-Here are some ideas to get you started:
+💻 Full-stack developer passionate about building modern web applications and AI-powered solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🏆 Certifications
+- **IBM Full Stack Software Developer** Professional Certificate
+- **IBM AI Developer** Professional Certificate
+- **Google UX Design** Professional Certificate
+
+## 🛠️ Tech Stack
+**Languages:** Python · JavaScript · SQL · HTML/CSS
+
+**Frameworks:** Django · React · Node.js · Flask
+
+**Cloud & DevOps:** Docker · Kubernetes · OpenShift · IBM Cloud · GitHub Actions
+
+**AI & Design:** Machine Learning · Generative AI · NLP · Figma
+
+- 🔜 **Certified Associate in Project Management (CAPM)®** — exam scheduled, June 2026
+## 📌 Featured Projects
+*Coming soon — building something exciting!*
+
+## 📫 Contact
+📧 shaden.khalid.alsaif@gmail.com
