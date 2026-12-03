@@ -18,7 +18,7 @@
 
 **AI & Design:** Machine Learning · Generative AI · NLP · Figma
 
-- 🔜 **Certified Associate in Project Management (CAPM)®** — exam scheduled, June 2026
+- 🔜 **Certified Associate in Project Management (CAPM)®** — exam scheduled, Des 2026
 ## 📌 Featured Projects
 *Coming soon — building something exciting!*
 
